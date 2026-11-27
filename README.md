@@ -12,8 +12,9 @@ Just a curiosity-driven human like **you**. Currently in the Ecuador Time Zone (
 Engineering robotic systems is what I do and love most.
 
 ###### Main Focus Areas
-- ROS 2
-- Robotics Hardware CAD
+- Agricultural Digital Twins for Robotics applications
+- Physical brain-inspired AI experimentation
+- Robotics Hardware CAD design
 
 ###### Learning...
   - Embedded systems with Rust (embassy_rs)
