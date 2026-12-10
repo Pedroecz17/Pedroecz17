@@ -12,7 +12,7 @@ Just a curiosity-driven human like **you**. Currently in the Ecuador Time Zone (
 Engineering robotic systems is what I do and love most.
 
 ###### Main Focus Areas
-- Agricultural Digital Twins for Robotics applications
+- Agricultural Robotics applications
 - Physical AI experimentation
 - Robotics Hardware CAD design
 
