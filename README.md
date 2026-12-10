@@ -13,7 +13,7 @@ Engineering robotic systems is what I do and love most.
 
 ###### Main Focus Areas
 - Agricultural Digital Twins for Robotics applications
-- Physical brain-inspired AI experimentation
+- Physical AI experimentation
 - Robotics Hardware CAD design
 
 ###### Learning...
